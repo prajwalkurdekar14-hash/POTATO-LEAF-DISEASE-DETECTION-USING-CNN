@@ -134,7 +134,7 @@ Validation Accuracy: 95%
 .
 ---
 📁 Suggested Project Structure
-``` 
+``` text
 Potato-Leaf-Disease-Classification-using-CNN/
 │
 ├── README.md
