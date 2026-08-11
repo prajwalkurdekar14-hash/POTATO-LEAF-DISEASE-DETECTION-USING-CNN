@@ -121,25 +121,20 @@ and whether overfitting is occurring.
 After training, the model is tested on new potato leaf images that were
 not part of the original dataset.
 The model predicts one of the following:
-``` text
+
 Potato Early Blight
 Potato Late Blight
 Potato Healthy Leaf
-```
+
 ---
 📊 Model Performance
-Add your final model results here after training.
-Example:
-``` text
-Training Accuracy: XX%
-Validation Accuracy: XX%
+Training Accuracy: 90%
+Validation Accuracy: 95%
 ```
-> Replace `XX%` with the actual accuracy obtained from your model.
-You can also add screenshots of your accuracy/loss graphs to the
-repository.
+.
 ---
 📁 Suggested Project Structure
-``` text
+``` 
 Potato-Leaf-Disease-Classification-using-CNN/
 │
 ├── README.md
