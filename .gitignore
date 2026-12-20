@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+.env*
+dataset/
+*.h5
+*.keras
+*.jpg
+*.JPG
+*.rar
+*.zip
+.DS_Store
